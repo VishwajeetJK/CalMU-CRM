@@ -10,7 +10,7 @@ Personal outreach CRM for pitching the Moonshot Residency. Track each founder co
 
 Records stay in this browser via local storage.
 
-On first load, the 196 YC F26 Demo Day companies in `src/lib/ycF26.json` are added at Reach Out, one record per company. Founder details come from the public YC company profiles. Companies with no listed founders are excluded.
+The pipeline follows `CalMU Founder Pipeline` as of 29 December 2026: 14 conversations at Introduction, including Floodgate, and 108 outreach companies at Reach Out. YC F26 profiles in `src/lib/ycF26.json` fill in founder details where a company matches. Hardware, robotics, manufacturing, chip design, defense and deep tech companies are left out.
 
 ## Run
 

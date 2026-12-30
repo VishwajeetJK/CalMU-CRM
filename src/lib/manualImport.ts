@@ -1,6 +1,7 @@
 import { emptyDraft } from './data'
 import { saveFounders } from './storage'
 import type { Founder } from './types'
+import { syncPipelineSheet } from './pipelineSync'
 import { loadWithImport, toYcFounder } from './ycImport'
 
 type Seed = {
@@ -339,5 +340,5 @@ export function loadPipeline(): Founder[] {
     }
     localStorage.setItem(key, now)
   }
-  return promoteYc(founders)
+  return syncPipelineSheet(promoteYc(founders))
 }
